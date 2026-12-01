@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bryan Ramos Gutiérrez · Control de calidad de café</title>
-<meta name="description" content="Control de calidad de café, análisis sensorial y barista líder. Certificado SCA Intermediate en Sensory Skills y Barista Skills. Calarcá, Quindío.">
+<meta name="description" content="Control de calidad de café, análisis sensorial, tueste y barista líder. Certificado SCA en Roasting Foundation, Sensory Skills y Barista Skills. Calarcá, Quindío.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>☕</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -62,13 +62,18 @@ ul.lista{margin:0;padding-left:1.1rem}
 ul.lista li{margin-bottom:.45rem}
 
 /* Certificaciones */
-.certs{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.certs{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
 .cert{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1.1rem 1.1rem 1rem;border-top-width:6px}
 .cert.s{border-top-color:#E9B91F}
 .cert.b{border-top-color:#9C4570}
+.cert.t{border-top-color:#EE5A24}
 .cert h3{font-size:1.1rem;margin-bottom:.15rem}
 .cert p{margin:0;font-size:.97rem;color:var(--muted)}
 .cert .org{color:var(--ink);margin-bottom:.6rem}
+
+.cert a.img{display:block;margin-top:1rem;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:#fff}
+.cert a.img img{display:block;width:100%;height:auto}
+.cert .ver{font-size:.92rem;margin-top:.5rem}
 
 /* Formación, competencias, referencias */
 .formacion{list-style:none;margin:0;padding:0}
@@ -103,7 +108,7 @@ footer{border-top:1px solid var(--line);padding:1.6rem 0 3rem;color:var(--muted)
     <img class="foto" src="foto.jpg" alt="Retrato de Bryan Ramos Gutiérrez" width="150" height="150">
     <div>
       <h1>Bryan Ramos Gutiérrez</h1>
-      <p class="rol">Control de calidad de café, análisis sensorial y barista líder</p>
+      <p class="rol">Control de calidad de café, análisis sensorial, tueste y barista líder</p>
       <ul class="contacto">
         <li>Calarcá, Quindío</li>
         <li><a href="tel:+573012985261">301 298 5261</a></li>
@@ -114,7 +119,7 @@ footer{border-top:1px solid var(--line);padding:1.6rem 0 3rem;color:var(--muted)
   <div class="estados" role="list" aria-label="Estados del café que analiza">
     <div class="e1" role="listitem"><b>Pergamino</b><span>Factor de rendimiento y humedad</span></div>
     <div class="e2" role="listitem"><b>Verde</b><span>Análisis físico y pasillas</span></div>
-    <div class="e3" role="listitem"><b>Tostado</b><span>Catación bajo metodología SCA</span></div>
+    <div class="e3" role="listitem"><b>Tostado</b><span>Perfiles de tueste y catación SCA</span></div>
   </div>
 </header>
 
@@ -122,8 +127,8 @@ footer{border-top:1px solid var(--line);padding:1.6rem 0 3rem;color:var(--muted)
 <section id="perfil">
   <h2>Perfil profesional</h2>
   <div>
-    <p>Profesional del sector del café de especialidad con sólida trayectoria en Finca La Morelia desde finales de 2023. Especializado en el aseguramiento de calidad integral en las etapas de café en pergamino, verde y tostado, con dominio en el cálculo del factor de rendimiento, análisis físico de pasillas y evaluación sensorial bajo metodología SCA.</p>
-    <p>Certificado por la Specialty Coffee Association (SCA) Intermediate en Barista Skills y Sensory Skills. Actualmente cursa 3.<sup>er</sup> semestre de Ingeniería de Software, integrando rigor técnico, pensamiento analítico y conocimiento de la cadena de valor para el control y estandarización de procesos cafeteros.</p>
+    <p>Profesional del sector del café de especialidad con sólida trayectoria en Finca La Morelia desde finales de 2023. Especializado en el aseguramiento de calidad integral en las etapas de café en pergamino, verde y tostado, con dominio en el cálculo del factor de rendimiento, análisis físico de pasillas, curvas/perfiles de tueste y evaluación sensorial bajo metodología SCA.</p>
+    <p>Certificado por la Specialty Coffee Association (SCA) en Roasting - Foundation, Barista Skills - Intermediate y Sensory Skills - Intermediate. Actualmente cursa 3.<sup>er</sup> semestre de Ingeniería de Software, integrando rigor técnico, pensamiento analítico y conocimiento de la cadena de valor para el control y estandarización de procesos cafeteros.</p>
   </div>
 </section>
 
@@ -134,24 +139,24 @@ footer{border-top:1px solid var(--line);padding:1.6rem 0 3rem;color:var(--muted)
 
     <div class="cargo">
       <h3>Asistente de Calidades</h3>
-      <p class="fechas">2025 – Actualidad</p>
+      <p class="fechas">2025 – 2026</p>
       <ul class="lista">
         <li>Control, evaluación física y caracterización de café en sus diferentes estados: pergamino, verde (almendra) y tostado.</li>
         <li>Determinación y cálculo del factor de rendimiento, porcentaje de pasilla, humedad y clasificación de defectos en grano.</li>
         <li>Ejecución de protocolos de análisis sensorial y catación para la evaluación y perfilado organoléptico de lotes de especialidad.</li>
-        <li>Supervisión de la consistencia técnica en tostión y aplicación de relaciones de extracción estandarizadas (ratios y proporciones de infusión/preparación).</li>
+        <li>Supervisión de la consistencia técnica en tostión, monitoreo de fases de desarrollo del tueste y aplicación de relaciones de extracción estandarizadas (ratios y proporciones de infusión/preparación).</li>
         <li>Seguimiento al cumplimiento de normativas físicas y organolépticas para la selección y comercialización de café de alta calidad.</li>
       </ul>
     </div>
 
     <div class="cargo">
       <h3>Guía Turístico y Divulgador Técnico</h3>
-      <p class="fechas">2024 – Actualidad</p>
+      <p class="fechas">2024 – 2026</p>
       <ul class="lista">
-        <li>Conducción de recorridos técnicos especializados sobre la cadena de valor: producción, beneficio, transformación y preparación del café.</li>
+        <li>Conducción de recorridos técnicos especializados sobre la cadena de valor: producción, beneficio, transformación, tueste y preparación del café.</li>
         <li>Explicación de procesos de tecnificación agrícola e industrial aplicados a la transformación de grano de especialidad.</li>
         <li>Divulgación de conceptos sensoriales, de calidad y de cultura cafetera adaptados a públicos nacionales e internacionales.</li>
-        <li>Generación de experiencias educativas e interactivas alrededor del procesamiento y preparación de café.</li>
+        <li>Generación de experiencias educativas e interactivas alrededor del procesamiento, tueste y preparación de café.</li>
       </ul>
     </div>
 
@@ -172,12 +177,23 @@ footer{border-top:1px solid var(--line);padding:1.6rem 0 3rem;color:var(--muted)
 <section id="certificaciones">
   <h2>Certificaciones en café</h2>
   <div class="certs">
+    <article class="cert t">
+      <h3>CSP Roasting – Foundation</h3>
+      <p class="org">Specialty Coffee Association (SCA)</p>
+      <p>9 de septiembre de 2026</p>
+      <p>Certificado N.º 876924</p>
+      <p>Entrenador autorizado: Andrés Leonardo Castro Sosa</p>
+      <a class="img" href="cert-roasting.jpg" target="_blank" rel="noopener"><img src="cert-roasting.jpg" alt="Certificado SCA CSP Roasting Foundation, N.º 876924, de Bryan Ramos Gutiérrez" loading="lazy"></a>
+      <p class="ver"><a href="cert-roasting.jpg" target="_blank" rel="noopener">Ver certificado completo</a></p>
+    </article>
     <article class="cert s">
       <h3>CSP Sensory Skills – Intermediate</h3>
       <p class="org">Specialty Coffee Association (SCA)</p>
       <p>21 de julio de 2026</p>
       <p>Certificado N.º 865651</p>
       <p>Entrenador autorizado: Andrés Leonardo Castro Sosa</p>
+      <a class="img" href="cert-sensory.jpg" target="_blank" rel="noopener"><img src="cert-sensory.jpg" alt="Certificado SCA CSP Sensory Skills Intermediate, N.º 865651, de Bryan Ramos Gutiérrez" loading="lazy"></a>
+      <p class="ver"><a href="cert-sensory.jpg" target="_blank" rel="noopener">Ver certificado completo</a></p>
     </article>
     <article class="cert b">
       <h3>CSP Barista Skills – Intermediate</h3>
@@ -185,6 +201,8 @@ footer{border-top:1px solid var(--line);padding:1.6rem 0 3rem;color:var(--muted)
       <p>16 de junio de 2026</p>
       <p>Certificado N.º 859795</p>
       <p>Entrenador autorizado: Andrés Leonardo Castro Sosa</p>
+      <a class="img" href="cert-barista.jpg" target="_blank" rel="noopener"><img src="cert-barista.jpg" alt="Certificado SCA CSP Barista Skills Intermediate, N.º 859795, de Bryan Ramos Gutiérrez" loading="lazy"></a>
+      <p class="ver"><a href="cert-barista.jpg" target="_blank" rel="noopener">Ver certificado completo</a></p>
     </article>
   </div>
 </section>
@@ -206,6 +224,7 @@ footer{border-top:1px solid var(--line);padding:1.6rem 0 3rem;color:var(--muted)
       <h3>Técnicas</h3>
       <ul class="lista">
         <li>Análisis físico (pergamino, verde, tostado) y factor de rendimiento</li>
+        <li>Fundamentos de tueste (Foundation Roasting), control de transferencia de calor y fases de desarrollo</li>
         <li>Cata y perfilamiento sensorial (metodología SCA)</li>
         <li>Control de ratios de extracción y recetas técnicas</li>
         <li>Calibración de equipos de molienda y espresso</li>
