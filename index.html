@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bryan Ramos Gutiérrez · Control de calidad de café</title>
+<meta name="description" content="Control de calidad de café, análisis sensorial y barista líder. Certificado SCA Intermediate en Sensory Skills y Barista Skills. Calarcá, Quindío.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>☕</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5F6F2; --panel:#FFFFFF; --ink:#17211B; --muted:#56635B; --line:#D5DAD2;
+  --pergamino:#E2D2AE; --verde:#6F8C5A; --tostado:#4A2C1D; --cereza:#A8243A;
+  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --text:"Newsreader",Georgia,"Times New Roman",serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#101612; --panel:#171F19; --ink:#EDF1EA; --muted:#A3AFA6; --line:#2B362E;
+    --pergamino:#CDBB92; --verde:#86A56E; --tostado:#7A4A31; --cereza:#E5677B;
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--text);font-size:1.0625rem;line-height:1.6}
+a{color:var(--cereza);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--cereza);outline-offset:3px;border-radius:2px}
+.wrap{max-width:900px;margin:0 auto;padding:0 1.25rem}
+
+/* Encabezado */
+header{padding:3rem 0 2rem}
+.id{display:grid;grid-template-columns:150px 1fr;gap:2rem;align-items:center}
+.foto{width:150px;height:150px;border-radius:50%;object-fit:cover;background:var(--panel);border:1px solid var(--line)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(2.2rem,6vw,3.7rem);line-height:1;letter-spacing:-.025em;margin:0 0 .6rem}
+.rol{font-family:var(--display);font-weight:500;font-size:1.1rem;color:var(--muted);margin:0 0 1rem}
+.contacto{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin:0;padding:0;list-style:none;font-size:1rem}
+
+/* Franja de los tres estados del café */
+.estados{display:grid;grid-template-columns:repeat(3,1fr);margin:2.2rem 0 0;border-radius:6px;overflow:hidden}
+.estados div{padding:1.1rem 1rem 1rem}
+.estados b{display:block;font-family:var(--display);font-weight:700;font-size:1.15rem;line-height:1.2}
+.estados span{font-size:.92rem;opacity:.85}
+.e1{background:var(--pergamino);color:#2C2412}
+.e2{background:var(--verde);color:#0F1A0B}
+.e3{background:var(--tostado);color:#F6EBDD}
+
+/* Secciones */
+section{display:grid;grid-template-columns:170px 1fr;gap:1.5rem;padding:2.2rem 0;border-top:1px solid var(--line)}
+h2{font-family:var(--display);font-weight:700;font-size:1.05rem;margin:0;padding-top:.15rem;color:var(--muted)}
+h3{font-family:var(--display);font-weight:700;font-size:1.25rem;margin:0}
+p{margin:0 0 1rem}
+.empresa{font-family:var(--display);font-weight:800;font-size:1.5rem;letter-spacing:-.01em;margin:0 0 1.4rem}
+
+.cargo{padding-left:1.1rem;border-left:3px solid var(--verde);margin-bottom:1.8rem}
+.cargo:last-child{margin-bottom:0}
+.fechas{font-style:italic;color:var(--muted);margin:.1rem 0 .7rem}
+ul.lista{margin:0;padding-left:1.1rem}
+ul.lista li{margin-bottom:.45rem}
+
+/* Certificaciones */
+.certs{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.cert{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1.1rem 1.1rem 1rem;border-top-width:6px}
+.cert.s{border-top-color:#E9B91F}
+.cert.b{border-top-color:#9C4570}
+.cert h3{font-size:1.1rem;margin-bottom:.15rem}
+.cert p{margin:0;font-size:.97rem;color:var(--muted)}
+.cert .org{color:var(--ink);margin-bottom:.6rem}
+
+/* Formación, competencias, referencias */
+.formacion{list-style:none;margin:0;padding:0}
+.formacion li{padding:.55rem 0;border-bottom:1px dashed var(--line)}
+.formacion li:last-child{border-bottom:0}
+.formacion b{font-family:var(--display);font-weight:700}
+.formacion small{display:block;color:var(--muted);font-size:.95rem}
+.comp{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem}
+.comp h3{font-size:1.05rem;margin-bottom:.6rem}
+.refs{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.refs b{font-family:var(--display);font-weight:700;display:block}
+.refs span{color:var(--muted);font-size:.97rem}
+
+footer{border-top:1px solid var(--line);padding:1.6rem 0 3rem;color:var(--muted);font-size:.95rem}
+
+@media (max-width:720px){
+  .id{grid-template-columns:1fr;gap:1.2rem;justify-items:start}
+  .foto{width:120px;height:120px}
+  .estados{grid-template-columns:1fr}
+  section{grid-template-columns:1fr;gap:.8rem}
+  .certs,.comp,.refs{grid-template-columns:1fr}
+}
+@media print{body{background:#fff;color:#000}.estados{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="id">
+    <img class="foto" src="foto.jpg" alt="Retrato de Bryan Ramos Gutiérrez" width="150" height="150">
+    <div>
+      <h1>Bryan Ramos Gutiérrez</h1>
+      <p class="rol">Control de calidad de café, análisis sensorial y barista líder</p>
+      <ul class="contacto">
+        <li>Calarcá, Quindío</li>
+        <li><a href="tel:+573012985261">301 298 5261</a></li>
+        <li><a href="mailto:ddhbryan@gmail.com">ddhbryan@gmail.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="estados" role="list" aria-label="Estados del café que analiza">
+    <div class="e1" role="listitem"><b>Pergamino</b><span>Factor de rendimiento y humedad</span></div>
+    <div class="e2" role="listitem"><b>Verde</b><span>Análisis físico y pasillas</span></div>
+    <div class="e3" role="listitem"><b>Tostado</b><span>Catación bajo metodología SCA</span></div>
+  </div>
+</header>
+
+<main>
+<section id="perfil">
+  <h2>Perfil profesional</h2>
+  <div>
+    <p>Profesional del sector del café de especialidad con sólida trayectoria en Finca La Morelia desde finales de 2023. Especializado en el aseguramiento de calidad integral en las etapas de café en pergamino, verde y tostado, con dominio en el cálculo del factor de rendimiento, análisis físico de pasillas y evaluación sensorial bajo metodología SCA.</p>
+    <p>Certificado por la Specialty Coffee Association (SCA) Intermediate en Barista Skills y Sensory Skills. Actualmente cursa 3.<sup>er</sup> semestre de Ingeniería de Software, integrando rigor técnico, pensamiento analítico y conocimiento de la cadena de valor para el control y estandarización de procesos cafeteros.</p>
+  </div>
+</section>
+
+<section id="experiencia">
+  <h2>Experiencia profesional</h2>
+  <div>
+    <p class="empresa">Café La Morelia S.A.S.</p>
+
+    <div class="cargo">
+      <h3>Asistente de Calidades</h3>
+      <p class="fechas">2025 – Actualidad</p>
+      <ul class="lista">
+        <li>Control, evaluación física y caracterización de café en sus diferentes estados: pergamino, verde (almendra) y tostado.</li>
+        <li>Determinación y cálculo del factor de rendimiento, porcentaje de pasilla, humedad y clasificación de defectos en grano.</li>
+        <li>Ejecución de protocolos de análisis sensorial y catación para la evaluación y perfilado organoléptico de lotes de especialidad.</li>
+        <li>Supervisión de la consistencia técnica en tostión y aplicación de relaciones de extracción estandarizadas (ratios y proporciones de infusión/preparación).</li>
+        <li>Seguimiento al cumplimiento de normativas físicas y organolépticas para la selección y comercialización de café de alta calidad.</li>
+      </ul>
+    </div>
+
+    <div class="cargo">
+      <h3>Guía Turístico y Divulgador Técnico</h3>
+      <p class="fechas">2024 – Actualidad</p>
+      <ul class="lista">
+        <li>Conducción de recorridos técnicos especializados sobre la cadena de valor: producción, beneficio, transformación y preparación del café.</li>
+        <li>Explicación de procesos de tecnificación agrícola e industrial aplicados a la transformación de grano de especialidad.</li>
+        <li>Divulgación de conceptos sensoriales, de calidad y de cultura cafetera adaptados a públicos nacionales e internacionales.</li>
+        <li>Generación de experiencias educativas e interactivas alrededor del procesamiento y preparación de café.</li>
+      </ul>
+    </div>
+
+    <div class="cargo">
+      <h3>Barista Líder</h3>
+      <p class="fechas">2023 – 2025</p>
+      <ul class="lista">
+        <li>Liderazgo, coordinación y distribución de funciones para el equipo de barra durante la operación diaria.</li>
+        <li>Control riguroso de variables técnicas de extracción, calibración de molinos y estandarización de recetas de espresso y filtrados.</li>
+        <li>Supervisión de la calidad del servicio, mantenimiento preventivo de equipos especializados y acompañamiento técnico al personal.</li>
+        <li>Participación activa en catas de control de calidad para asegurar la fidelidad del perfil sensorial servido al cliente.</li>
+        <li>Gestión de la atención personalizada al cliente y resolución eficiente de contingencias operativas.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="certificaciones">
+  <h2>Certificaciones en café</h2>
+  <div class="certs">
+    <article class="cert s">
+      <h3>CSP Sensory Skills – Intermediate</h3>
+      <p class="org">Specialty Coffee Association (SCA)</p>
+      <p>21 de julio de 2026</p>
+      <p>Certificado N.º 865651</p>
+      <p>Entrenador autorizado: Andrés Leonardo Castro Sosa</p>
+    </article>
+    <article class="cert b">
+      <h3>CSP Barista Skills – Intermediate</h3>
+      <p class="org">Specialty Coffee Association (SCA)</p>
+      <p>16 de junio de 2026</p>
+      <p>Certificado N.º 859795</p>
+      <p>Entrenador autorizado: Andrés Leonardo Castro Sosa</p>
+    </article>
+  </div>
+</section>
+
+<section id="formacion">
+  <h2>Formación académica</h2>
+  <ul class="formacion">
+    <li><b>Ingeniería de Software</b> (en curso, 3.<sup>er</sup> semestre)<small>EAM Universidad · Armenia, Quindío</small></li>
+    <li><b>Técnico en Sistemas y Programación</b> (2020 – 2022)<small>Politécnico Master Web · Calarcá, Quindío</small></li>
+    <li><b>Media Técnica en Agropecuaria</b> (2019 – 2022)<small>Institución Educativa Jesús María Morales – SENA</small></li>
+    <li><b>Bachiller Académico</b> (2022)<small>Institución Educativa Jesús María Morales</small></li>
+  </ul>
+</section>
+
+<section id="competencias">
+  <h2>Competencias y habilidades</h2>
+  <div class="comp">
+    <div>
+      <h3>Técnicas</h3>
+      <ul class="lista">
+        <li>Análisis físico (pergamino, verde, tostado) y factor de rendimiento</li>
+        <li>Cata y perfilamiento sensorial (metodología SCA)</li>
+        <li>Control de ratios de extracción y recetas técnicas</li>
+        <li>Calibración de equipos de molienda y espresso</li>
+        <li>Manejo de herramientas de software y análisis de datos</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Profesionales</h3>
+      <ul class="lista">
+        <li>Liderazgo de equipos y coordinación operativa</li>
+        <li>Rigor analítico y atención al detalle en laboratorio</li>
+        <li>Comunicación técnica y divulgación educacional</li>
+        <li>Estandarización y control de procesos</li>
+        <li>Resolución de problemas técnicos</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="referencias">
+  <h2>Referencias laborales</h2>
+  <div class="refs">
+    <div><b>Manuel Santiago Borrero</b><span>Representante legal · Café La Morelia S.A.S.</span></div>
+    <div><b>Santiago García</b><span>Jefe de Calidades · Café La Morelia S.A.S.</span></div>
+  </div>
+</section>
+</main>
+
+<footer>Bryan Ramos Gutiérrez · Calarcá, Quindío · <a href="mailto:ddhbryan@gmail.com">ddhbryan@gmail.com</a></footer>
+
+</div>
+</body>
+</html>
